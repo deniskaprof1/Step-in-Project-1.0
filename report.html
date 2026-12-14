@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Step-in • Заказы на проверку</title>
+<style>
+:root{--ink:#152a29;--paper:#faf9f3;--muted:#526260;--accent:#006553;--line:#cad4cc}
+*{box-sizing:border-box}
+body{max-width:960px;margin:auto;padding:26px clamp(16px,5vw,56px) 50px;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:4px 1em;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:12px}
+header b,.topic,.number,time{font:700 13px/1.5 'Courier New',monospace;letter-spacing:.04em}
+header b,.topic{color:var(--accent);text-transform:uppercase}
+h1{font:normal clamp(34px,6vw,54px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:30px 0 12px}
+.counts{font-weight:bold;font-variant-numeric:tabular-nums}
+p,.meta,small,time,.number{color:var(--muted)}
+p{margin:10px 0 20px;max-width:76ch;font-size:15px}
+main{border-top:2px solid var(--ink)}
+article{display:grid;grid-template-columns:32px 1fr 210px;align-items:baseline;gap:10px;padding:20px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+h2{font-size:20px;line-height:1.25;margin:3px 0 6px;overflow-wrap:anywhere}
+a{display:inline-block;color:inherit;text-decoration:underline;text-decoration-color:#8caaa2;text-underline-offset:4px;text-decoration-thickness:1px;padding:9px 0;min-height:44px}
+a:hover,a:focus-visible{color:var(--accent);text-decoration-color:currentColor}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+aside{text-align:right}strong{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+small,.meta{display:block;font-size:14px}footer{margin-top:22px}
+@media(max-width:680px){article{grid-template-columns:1fr;gap:6px}.number{display:none}aside{text-align:left}h2{font-size:19px;margin-bottom:0}small{font-size:13px}.meta{margin-bottom:4px}}
+@media print{body{background:white;padding:0}p,small,.meta{font-size:12pt}}
+</style>
+</head>
+<body>
+<header><b>Step-in / 01</b><time>$date</time></header>
+<h1>Заказы на проверку</h1>
+<div class="counts">$stats</div>
+<p>С отметкой предоплаты: $flagged. Бюджет не гарантирует оплату. Нажми на название и проверь, открыт ли заказ, доступен ли он из твоей страны и есть ли резерв по сделке.</p>
+<main>$listings</main>
+<footer><b>Как читать подборку</b>
+<p>Это снимок выгрузок Apify, а не проверка карточек в реальном времени. Вверху — заказы с отметкой предоплаты и меньшим числом откликов. В конец вынесены публикации старше недели с известным часовым поясом. Для Kwork указан желаемый бюджет, не максимум. Дата в шапке — время формирования отчёта.</p></footer>
+</body>
+</html>

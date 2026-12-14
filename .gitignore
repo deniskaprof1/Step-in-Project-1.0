@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.key
+*.pem
+*.json
+*.jsonl
+*.csv
+*.sqlite*
+*.db
+data/
+reports/
+*.html
+!report.html
